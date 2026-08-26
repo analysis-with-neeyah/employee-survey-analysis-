@@ -175,7 +175,7 @@ The interactive dashboard was built in **Microsoft Excel** and includes:
 
 ## 👩‍💻 About Me
 
-I'm Ganiyat, a Data Analyst passionate about turning raw data into clear, actionable insights.
+I'm Ganiyat, a Data Analyst passionate about turning raw data into clear and actionable insights.
 
 - 📌 GitHub: [analysis-with-neeyah](https://github.com/analysis-with-neeyah)
 
