@@ -46,6 +46,17 @@ My goal was to uncover what employees feel strongly about, identify where dissat
 **Clean dataset: 14,575 rows × 11 columns**
 
 ---
+---
+
+## 🔎 Analysis Approach
+
+- Used Excel formulas to clean, standardize, and prepare survey data for analysis.
+- Created a unified role field using an IF formula to support role-level comparisons.
+- Used PivotTables to analyze employee satisfaction across questions, departments, and roles.
+- Calculated average response scores to identify the highest- and lowest-rated survey questions.
+- Compared satisfaction patterns across departments and employee roles.
+- Built an interactive dashboard using charts, KPI cards, and slicers to communicate key findings.
+---
 
 ## 📈 Key Findings
 
@@ -90,7 +101,6 @@ My goal was to uncover what employees feel strongly about, identify where dissat
 **By Department:**
 - 🏆 **Family Justice Center** — highest satisfaction across the board
 - ⚠️ **Sheriff's Department** — lowest satisfaction, particularly around recognition and growth
-- Smaller, close-knit departments consistently report higher engagement
 - High-stress departments score lower on recognition and work-life balance
 
 **By Role:**
@@ -111,8 +121,7 @@ My goal was to uncover what employees feel strongly about, identify where dissat
 - **10,461 respondents (71.8%)** did not identify a specific role — this points to a data collection gap worth addressing in future survey designs
 - The average response score of **2.98/4.00** shows that despite a 75.20% satisfaction rate, there is meaningful room for improvement
 - **Q1 (Job clarity)** being the highest rated reflects strong internal communication around expectations — a key strength to maintain
-- Directors report the highest satisfaction, likely reflecting greater autonomy and decision-making power
-
+- Directors report the highest satisfaction among the roles analyzed, while Staff report the lowest. Further analysis would be needed to determine the factors contributing to this difference.
 ---
 
 ## 💡 Recommendations
